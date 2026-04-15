@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8E1"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Telur Asin Spesial"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#6D4C41"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Gambar Telur -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_marginBottom="20dp">
+
+            <!-- Putih telur -->
+            <View
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                android:layout_gravity="center"
+                android:background="@drawable/hijauuuuuuuuu"/>
+
+            <!-- Kuning telur -->
+
+
+        </FrameLayout>
+
+        <!-- Deskripsi -->
+        <TextView
+            android:id="@+id/txtDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Telur asin dengan cita rasa gurih dan lezat, cocok untuk segala hidangan. Dibuat dari bahan pilihan dengan kualitas terbaik."
+            android:textColor="#5D4037"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Detail -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Rasa: Gurih &amp;Creamy\n• Warna: Kuning cerah\n• Tekstur: Lembut\n• Kualitas: Premium"
+            android:textColor="#4E342E"
+            android:textSize="14sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Input jumlah -->
+        <EditText
+            android:id="@+id/inputJumlah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="pesan"
+            android:textSize="48dp"
+            android:inputType="number"
+            android:background="#FFFFFF"
+            android:padding="10dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Tombol Pesan -->
+        <Button
+            android:id="@+id/btnPesan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pesan Sekarang"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FFB300"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Tombol Reset -->
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8D6E63"/>
+
+    </LinearLayout>
+
+</ScrollView>
